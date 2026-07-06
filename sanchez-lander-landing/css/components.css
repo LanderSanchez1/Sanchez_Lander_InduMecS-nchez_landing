@@ -1,0 +1,510 @@
+/* Componentes — encabezado, hero, tarjetas, stats, testimonios, formulario, footer */
+
+.text-primary-custom {
+    color: var(--color-principal);
+}
+
+/* Encabezado */
+.site-header {
+    background-color: var(--color-blanco);
+    box-shadow: 0 2px 12px var(--color-sombra);
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+}
+
+.site-header .navbar-brand {
+    font-weight: 700;
+    color: var(--color-principal);
+    font-size: 1.1rem;
+}
+
+.site-header .navbar-brand img {
+    height: 40px;
+    width: auto;
+}
+
+.site-header .nav-link {
+    color: var(--color-texto);
+    font-weight: 500;
+    padding: 0.5rem 0.75rem;
+    transition: color var(--transicion);
+}
+
+.site-header .nav-link:hover,
+.site-header .nav-link:focus {
+    color: var(--color-principal);
+}
+
+.site-header .navbar-toggler {
+    border-color: var(--color-secundario);
+}
+
+.site-header .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23465762' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.nav-mobile {
+    flex-direction: column;
+    width: 100%;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--color-fondo);
+    margin-top: 0.5rem;
+}
+
+@media (min-width: 992px) {
+    .nav-mobile {
+        flex-direction: row;
+        width: auto;
+        padding-top: 0;
+        border-top: none;
+        margin-top: 0;
+    }
+}
+
+/* Hero */
+.hero {
+    background: linear-gradient(
+        135deg,
+        var(--color-secundario) 0%,
+        var(--color-fondo) 50%,
+        var(--color-acento) 100%
+    );
+    padding: 2.5rem 0;
+    min-height: auto;
+}
+
+.hero-contenido {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background-color: var(--color-blanco);
+    color: var(--color-principal);
+    padding: 0.35rem 0.85rem;
+    border-radius: 2rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    width: fit-content;
+}
+
+.hero h1 {
+    color: var(--color-principal);
+    font-size: 1.75rem;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.hero-lead {
+    color: var(--color-texto-claro);
+    font-size: 1rem;
+}
+
+.hero-imagen {
+    border-radius: var(--radio-borde);
+    box-shadow: 0 8px 24px var(--color-sombra);
+    object-fit: cover;
+    width: 100%;
+    max-height: 280px;
+}
+
+.btn-principal {
+    background-color: var(--color-principal);
+    border-color: var(--color-principal);
+    color: var(--color-blanco);
+    font-weight: 600;
+    padding: 0.65rem 1.5rem;
+    border-radius: var(--radio-borde);
+    transition: background-color var(--transicion), transform var(--transicion);
+}
+
+.btn-principal:hover,
+.btn-principal:focus {
+    background-color: #364652;
+    border-color: #364652;
+    color: var(--color-blanco);
+    transform: translateY(-2px);
+}
+
+.btn-secundario {
+    background-color: transparent;
+    border: 2px solid var(--color-principal);
+    color: var(--color-principal);
+    font-weight: 600;
+    padding: 0.65rem 1.5rem;
+    border-radius: var(--radio-borde);
+    transition: background-color var(--transicion), color var(--transicion);
+}
+
+.btn-secundario:hover,
+.btn-secundario:focus {
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+}
+
+/* Presentación */
+.presentacion-icono {
+    font-size: 2.5rem;
+    color: var(--color-principal);
+    margin-bottom: 1rem;
+}
+
+.lista-beneficios {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.lista-beneficios li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6rem;
+    margin-bottom: 0.75rem;
+}
+
+.lista-beneficios i {
+    color: var(--color-principal);
+    font-size: 1.1rem;
+    margin-top: 0.15rem;
+    flex-shrink: 0;
+}
+
+/* Tarjetas de servicio */
+.tarjeta-servicio {
+    border: none;
+    border-radius: var(--radio-borde);
+    box-shadow: 0 4px 16px var(--color-sombra);
+    transition: transform var(--transicion), box-shadow var(--transicion);
+    height: 100%;
+    overflow: hidden;
+}
+
+.tarjeta-servicio:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px var(--color-sombra);
+}
+
+.tarjeta-servicio .card-img-top {
+    height: 180px;
+    object-fit: cover;
+}
+
+.tarjeta-servicio-icono {
+    width: 3rem;
+    height: 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--color-acento);
+    border-radius: 50%;
+    font-size: 1.4rem;
+    color: var(--color-principal);
+    margin-bottom: 0.75rem;
+}
+
+.tarjeta-servicio .card-title {
+    color: var(--color-principal);
+    font-weight: 700;
+}
+
+.tarjeta-servicio .card-link {
+    color: var(--color-principal);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.tarjeta-servicio .card-link:hover {
+    text-decoration: underline;
+}
+
+/* Carrusel / proyectos */
+.carousel-proyectos {
+    border-radius: var(--radio-borde);
+    overflow: hidden;
+    box-shadow: 0 6px 20px var(--color-sombra);
+}
+
+.carousel-proyectos .carousel-caption {
+    background: rgba(70, 87, 98, 0.85);
+    border-radius: var(--radio-borde);
+    padding: 1rem 1.25rem;
+    bottom: 1.5rem;
+    left: 1rem;
+    right: 1rem;
+}
+
+.carousel-proyectos .carousel-indicators [data-bs-target] {
+    background-color: var(--color-principal);
+}
+
+.carousel-proyectos .carousel-control-prev-icon,
+.carousel-proyectos .carousel-control-next-icon {
+    filter: invert(1);
+}
+
+.carousel-proyectos .carousel-item img,
+.carousel-imagen {
+    height: 280px;
+    object-fit: cover;
+}
+
+/* Carrusel CSS-only (sin JavaScript) */
+.carousel-proyectos.carousel-css .carousel-inner {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+}
+
+.carousel-proyectos.carousel-css .carousel-item {
+    flex: 0 0 100%;
+    scroll-snap-align: start;
+}
+
+.carousel-proyectos.carousel-css .carousel-control-prev,
+.carousel-proyectos.carousel-css .carousel-control-next,
+.carousel-proyectos.carousel-css .carousel-indicators {
+    display: none;
+}
+
+@media (min-width: 768px) {
+    .carousel-proyectos .carousel-item img,
+    .carousel-imagen {
+        height: 320px;
+    }
+}
+
+/* Indicadores / stats */
+.stats-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+}
+
+.stat-item {
+    text-align: center;
+    padding: 1.5rem 1rem;
+    background-color: var(--color-blanco);
+    border-radius: var(--radio-borde);
+    box-shadow: 0 4px 12px var(--color-sombra);
+}
+
+.stat-item i {
+    font-size: 2rem;
+    color: var(--color-principal);
+    margin-bottom: 0.5rem;
+}
+
+.stat-numero {
+    display: block;
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--color-principal);
+    line-height: 1.2;
+}
+
+.stat-etiqueta {
+    color: var(--color-texto-claro);
+    font-size: 0.9rem;
+}
+
+/* Testimonios */
+.tarjeta-testimonio {
+    border: none;
+    border-left: 4px solid var(--color-acento);
+    border-radius: var(--radio-borde);
+    box-shadow: 0 4px 16px var(--color-sombra);
+    height: 100%;
+    background-color: var(--color-blanco);
+}
+
+.testimonio-avatar {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background-color: var(--color-secundario);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: var(--color-principal);
+    flex-shrink: 0;
+}
+
+.testimonio-nombre {
+    font-weight: 700;
+    color: var(--color-principal);
+    margin-bottom: 0;
+}
+
+.testimonio-rol {
+    font-size: 0.85rem;
+    color: var(--color-texto-claro);
+}
+
+.testimonio-texto {
+    font-style: italic;
+    color: var(--color-texto);
+}
+
+/* Formulario CTA */
+.formulario-contacto {
+    background-color: var(--color-blanco);
+    border-radius: var(--radio-borde);
+    padding: 1.5rem;
+    box-shadow: 0 6px 24px var(--color-sombra);
+}
+
+.formulario-contacto .form-label {
+    font-weight: 600;
+    color: var(--color-principal);
+    font-size: 0.9rem;
+}
+
+.formulario-contacto .form-control,
+.formulario-contacto .form-select {
+    border: 1px solid var(--color-secundario);
+    border-radius: var(--radio-borde);
+    padding: 0.6rem 0.85rem;
+}
+
+.formulario-contacto .form-control:focus,
+.formulario-contacto .form-select:focus {
+    border-color: var(--color-principal);
+    box-shadow: 0 0 0 0.2rem rgba(70, 87, 98, 0.2);
+}
+
+/* Footer */
+.site-footer {
+    background-color: var(--color-principal);
+    color: var(--color-secundario);
+    padding: 2.5rem 0 1rem;
+}
+
+.site-footer h3 {
+    color: var(--color-blanco);
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+}
+
+.site-footer a {
+    color: var(--color-secundario);
+    text-decoration: none;
+    transition: color var(--transicion);
+}
+
+.site-footer a:hover {
+    color: var(--color-blanco);
+}
+
+.site-footer .red-social {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.1);
+    font-size: 1.2rem;
+    transition: background-color var(--transicion);
+}
+
+.site-footer .red-social:hover {
+    background-color: rgba(255, 255, 255, 0.25);
+    color: var(--color-blanco);
+}
+
+.footer-copy {
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    margin-top: 2rem;
+    padding-top: 1rem;
+    text-align: center;
+    font-size: 0.85rem;
+}
+
+/* Media queries — componentes */
+@media (min-width: 768px) {
+    .hero {
+        padding: 4rem 0;
+    }
+
+    .hero h1 {
+        font-size: 2.25rem;
+    }
+
+    .hero-imagen {
+        max-height: 360px;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .tarjeta-servicio .card-img-top {
+        height: 200px;
+    }
+}
+
+@media (min-width: 992px) {
+    .hero-contenido {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .hero-texto {
+        flex: 1;
+    }
+
+    .hero-visual {
+        flex: 1;
+    }
+
+    .hero h1 {
+        font-size: 2.75rem;
+    }
+
+    .hero-imagen {
+        max-height: 420px;
+    }
+
+    .formulario-contacto {
+        padding: 2rem;
+    }
+}
+/*=============================
+    INDICADORES
+==============================*/
+
+.stat-card{
+    border-radius:18px;
+    background:#fff;
+    transition:all .35s ease;
+    cursor:default;
+}
+
+.stat-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(0,0,0,.18)!important;
+}
+
+.stat-icon{
+    font-size:3rem;
+    color:var(--color-principal);
+}
+
+.stat-numero{
+    font-size:2.5rem;
+    font-weight:700;
+    color:var(--color-oscuro);
+}
+
+.stat-etiqueta{
+    color:#666;
+    font-size:1rem;
+}

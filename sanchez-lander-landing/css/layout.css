@@ -1,0 +1,84 @@
+/* Layout general — mobile first */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+body {
+    font-family: var(--fuente-principal);
+    color: var(--color-texto);
+    background-color: var(--color-fondo-claro);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.seccion {
+    padding: var(--espaciado-seccion) 0;
+}
+
+.seccion-titulo {
+    color: var(--color-principal);
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.seccion-subtitulo {
+    color: var(--color-texto-claro);
+    max-width: 640px;
+    margin-bottom: 2rem;
+}
+
+.seccion-titulo::after {
+    content: "";
+    display: block;
+    width: 3rem;
+    height: 3px;
+    background-color: var(--color-acento);
+    margin-top: 0.75rem;
+}
+
+.seccion-fondo {
+    background-color: var(--color-fondo);
+}
+
+.seccion-oscuro {
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+}
+
+.seccion-oscuro .seccion-titulo {
+    color: var(--color-blanco);
+}
+
+.seccion-oscuro .seccion-titulo::after {
+    background-color: var(--color-secundario);
+}
+
+.seccion-oscuro .seccion-subtitulo {
+    color: var(--color-secundario);
+}
+
+@media (min-width: 768px) {
+    :root {
+        --espaciado-seccion: 4.5rem;
+    }
+}
+
+@media (min-width: 992px) {
+    :root {
+        --espaciado-seccion: 5.5rem;
+    }
+}

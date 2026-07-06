@@ -1,0 +1,17 @@
+/* Variables de identidad visual — InduMec Sánchez */
+
+:root {
+    --color-principal: #465762;
+    --color-secundario: #B9CAD6;
+    --color-acento: #C5DDD6;
+    --color-fondo: #D5DEE3;
+    --color-fondo-claro: #f4f7f9;
+    --color-texto: #2c3a42;
+    --color-texto-claro: #5a6b75;
+    --color-blanco: #ffffff;
+    --color-sombra: rgba(70, 87, 98, 0.12);
+    --fuente-principal: "Segoe UI", system-ui, -apple-system, sans-serif;
+    --transicion: 0.3s ease;
+    --radio-borde: 0.5rem;
+    --espaciado-seccion: 3.5rem;
+}
