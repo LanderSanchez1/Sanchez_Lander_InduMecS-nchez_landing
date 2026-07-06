@@ -6,6 +6,11 @@ Landing page profesional para una empresa ficticia de **maquinaria industrial y 
 
 **InduMec Sánchez** — Soluciones integrales en maquinaria industrial, mantenimiento preventivo, reparación, repuestos y soporte técnico.
 
+Descripción de la landing page
+<img width="1811" height="707" alt="image" src="https://github.com/user-attachments/assets/bc690907-05a7-4646-9b3f-a407139663cf" />
+
+Este proyecto consiste en el desarrollo de una Landing Page moderna y completamente responsive para la empresa ficticia InduMec Sánchez. La página tiene como objetivo presentar los servicios ofrecidos por la empresa, mostrar información relevante para los clientes y facilitar el contacto mediante un formulario. El diseño fue desarrollado siguiendo la metodología Mobile First, utilizando HTML5 semántico, CSS externo y Bootstrap 5 para garantizar una correcta visualización en dispositivos móviles, tabletas y computadoras.
+
 ## Tecnologías utilizadas
 
 - HTML5 semántico
@@ -55,16 +60,11 @@ sanchez-lander-landing/
 9. Pie de página con datos de contacto y redes sociales
 
 ## Cómo visualizar
-
-Abrir `index.html` en un navegador web o servir la carpeta con un servidor local:
-
-```bash
-# Con Python
-python -m http.server 8080
-
-# Con Live Server (VS Code)
-# Clic derecho en index.html → Open with Live Server
-```
+Instrucciones para abrir la página
+Descargar o clonar el repositorio.
+Abrir la carpeta del proyecto.
+Ejecutar el archivo index.html desde cualquier navegador web moderno.
+También puede utilizarse la extensión Live Server de Visual Studio Code para visualizar la página durante el desarrollo.
 
 ## Responsive
 
@@ -76,8 +76,6 @@ Diseño mobile first probado en:
 
 ## Autor
 
-Sánchez Lander
+Sánchez Lander - 2026
 
-## Licencia
 
-Proyecto educativo. Todos los datos de contacto son ficticios.
